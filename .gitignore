@@ -1,0 +1,9 @@
+# Dados de clientes e fornecedores nunca entram neste repositório
+dados/
+*.csv
+*.vcf
+*.zip
+_chat.txt
+Conversa do WhatsApp*
+WhatsApp Chat*
+__pycache__/
